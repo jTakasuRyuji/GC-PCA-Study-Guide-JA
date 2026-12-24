@@ -2,7 +2,7 @@
 
 > [!TIP]
 > **CBT 模擬試験シミュレーター（GitHub Pages）**: ブラウザからそのまま本試験モード・タイムアタックモード（5分/10分/15分）・学習モードを体験できます。  
-> 👉 **[Google Cloud PCA 模擬試験 (CBT) を今すぐ受験する](https://jtakasuryuji.github.io/GC-PCA-Study-Guide-JA/)**
+> 👉 **[Google Cloud PCA 模擬試験 (CBT) を今すぐ受験する](https://jtakasuryuji.github.io/GoogleCloud-PCA-Study-Guide-JA/)**
 
 このスタディガイドは、**Google Cloud Professional Cloud Architect（PCA）** 試験に合格するための日本語学習ガイドです。Google Cloud Well-Architected Framework（6 つの柱）、ケーススタディ対策、マルチリージョン設計、セキュリティ境界（VPC Service Controls）、ハイブリッド接続、SRE 運用を体系的に整理しています。同リポジトリ内の [practice-exam.html](practice-exam.html) で実試験 CBT 風の想定模擬試験を受験できます。
 
